@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio de Angelo Pino Ponce, Ingeniero en Computación e Informática. Desarrollo frontend, backend y proyectos de software.">
+  <meta name="theme-color" content="#0c1424">
+  <title>Angelo Pino Ponce | Desarrollador de Software</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0c1424;
+      --surface: #142138;
+      --border: #2b3c56;
+      --text: #f2f6fd;
+      --muted: #b2c0d3;
+      --accent: #72e4cb;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--text);
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+    .container { width: min(1060px, calc(100% - 40px)); margin-inline: auto; }
+    .skip { position: absolute; left: -9999px; top: 8px; background: white; color: black; padding: 8px; }
+    .skip:focus { left: 8px; z-index: 10; }
+    header { border-bottom: 1px solid var(--border); }
+    .nav { display: flex; justify-content: space-between; align-items: center;
+      gap: 20px; min-height: 74px; }
+    .brand { font-weight: 800; text-decoration: none; letter-spacing: .02em; }
+    nav { display: flex; gap: 22px; flex-wrap: wrap; }
+    nav a { text-decoration: none; color: var(--muted); font-size: .94rem; }
+    nav a:hover, .link:hover { color: var(--accent); }
+    .hero { padding: 100px 0 90px; background: radial-gradient(ellipse at 82% 10%, #183a51 0, transparent 55%); }
+    .eyebrow { margin: 0 0 12px; color: var(--accent); font-weight: 700; letter-spacing: .09em; text-transform: uppercase; font-size: .8rem; }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.1; letter-spacing: -.045em; margin: 0 0 16px; }
+    h2 { font-size: clamp(1.65rem, 3vw, 2.1rem); margin: 0 0 18px; line-height: 1.25; }
+    h3 { font-size: 1.12rem; margin: 0 0 8px; }
+    .lead { max-width: 730px; color: var(--muted); font-size: 1.14rem; margin: 0; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .btn { display: inline-block; padding: 11px 20px; border-radius: 10px; font-weight: 700;
+      text-decoration: none; border: 1px solid var(--border); }
+    .btn.primary { background: var(--accent); color: #09211d; border-color: var(--accent); }
+    .btn:hover { transform: translateY(-2px); }
+    section { padding: 65px 0; scroll-margin-top: 25px; }
+    .muted { color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .card { border: 1px solid var(--border); background: var(--surface);
+      border-radius: 16px; padding: 24px; }
+    .card p { margin: 0 0 12px; color: var(--muted); }
+    .card p:last-child { margin-bottom: 0; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .tag { background: #20354a; border: 1px solid #34516a; color: #e4edf7;
+      border-radius: 999px; padding: 4px 11px; font-size: .85rem; }
+    .meta { color: var(--accent); font-size: .9rem; font-weight: 700; margin-bottom: 10px; }
+    .link { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 4px; }
+    footer { margin-top: 45px; padding: 30px 0; border-top: 1px solid var(--border);
+      color: var(--muted); font-size: .9rem; }
+    @media (max-width: 680px) {
+      .nav { align-items: flex-start; flex-direction: column; padding-block: 16px; }
+      nav { gap: 14px; }
+      .hero { padding-block: 70px; }
+      .grid { grid-template-columns: 1fr; }
+      section { padding-block: 45px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .btn:hover { transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#contenido">Ir al contenido</a>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#inicio">AP / DEV</a>
+      <nav aria-label="Navegación principal">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <div class="hero" id="inicio">
+      <div class="container">
+        <p class="eyebrow">Desarrollo de software · Chile</p>
+        <h1>Hola, soy Angelo<br>Pino Ponce.</h1>
+        <p class="lead">Ingeniero en Computación e Informática. Me enfoco en el desarrollo,
+          mantenimiento y mejora de software, interfaces reutilizables e integración de tecnologías.</p>
+        <div class="actions">
+          <a class="btn primary" href="#proyectos">Ver proyectos</a>
+          <a class="btn" href="https://github.com/KaliKagura" target="_blank" rel="noopener noreferrer">Mi GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <section class="container" id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <p class="lead">Soy titulado de Ingeniería en Computación e Informática de la Universidad Andrés Bello.
+        Tengo experiencia profesional en Banco BICE trabajando con componentes UI, documentación técnica,
+        pruebas unitarias y mejoras de software. También he desarrollado proyectos académicos frontend,
+        backend y de análisis predictivo con Python.</p>
+      <div class="tags" aria-label="Tecnologías y herramientas">
+        <span class="tag">React.js</span><span class="tag">Angular</span>
+        <span class="tag">JavaScript</span><span class="tag">TypeScript</span>
+        <span class="tag">Node.js</span><span class="tag">Python</span>
+        <span class="tag">PostgreSQL</span><span class="tag">SQL</span>
+        <span class="tag">Git</span><span class="tag">Storybook</span>
+        <span class="tag">Stencil</span><span class="tag">APIs REST</span>
+      </div>
+    </section>
+
+    <section class="container" id="experiencia">
+      <h2>Experiencia profesional</h2>
+      <article class="card">
+        <div class="meta">Banco BICE · Diciembre 2025 – Marzo 2026</div>
+        <h3>Frontend Developer</h3>
+        <p>Mantenimiento y mejora de una librería interna de componentes de interfaz de usuario.
+          Documentación con Storybook, revisión de pruebas unitarias, validación de diseños
+          de Figma y adaptación de componentes con Stencil.</p>
+        <div class="tags"><span class="tag">Componentes UI</span>
+          <span class="tag">Storybook</span><span class="tag">Testing</span>
+          <span class="tag">Stencil</span><span class="tag">Metodologías ágiles</span></div>
+      </article>
+    </section>
+
+    <section class="container" id="proyectos">
+      <h2>Proyectos destacados</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="meta">Proyecto académico · Fullstack</div>
+          <h3>Plataforma E-commerce</h3>
+          <p>Aplicación web con interfaces en React, backend en Node.js, API REST,
+            base de datos PostgreSQL y funcionalidades para gestionar productos.</p>
+          <div class="tags"><span class="tag">React.js</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span></div>
+        </article>
+        <article class="card">
+          <div class="meta">Proyecto de título · Datos y predicción</div>
+          <h3>Plataforma de análisis predictivo</h3>
+          <p>Procesamiento de archivos CSV con scripts Python integrados a Node.js,
+            modelos de regresión para predicciones y generación de gráficos y resultados.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Node.js</span><span class="tag">Machine Learning</span></div>
+        </article>
+        <article class="card">
+          <div class="meta">Proyecto académico · Backend</div>
+          <h3>Sistema de biblioteca</h3>
+          <p>Desarrollo backend de un sistema de gestión con arquitectura MVC,
+            operaciones CRUD, APIs y conexión con base de datos.</p>
+          <div class="tags"><span class="tag">Backend</span><span class="tag">MVC</span><span class="tag">APIs CRUD</span></div>
+        </article>
+      </div>
+      <p class="muted">Los proyectos se presentan mediante descripciones generales.
+        No se comparte código privado ni información confidencial.</p>
+    </section>
+
+    <section class="container" id="contacto">
+      <h2>Contacto</h2>
+      <p class="lead">Estoy interesado en oportunidades junior de desarrollo de software,
+        especialmente frontend, backend y fullstack.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:angelo.pino.live@gmail.com">Escríbeme por correo</a>
+        <a class="btn" href="https://github.com/KaliKagura" target="_blank" rel="noopener noreferrer">Ver GitHub</a>
+      </div>
+      <!-- Si subes tu CV público al repositorio, puedes añadir aquí un enlace a su archivo PDF. -->
+    </section>
+  </main>
+
+  <footer><div class="container">© 2026 Angelo Pino Ponce · Portafolio personal</div></footer>
+</body>
+</html>
